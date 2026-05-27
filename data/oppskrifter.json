@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "heading": "Birria tacos",
+    "description": "Juicy tacos with slow-cooked beef, cheese, cilantro and lime.",
+    "paragraph": "Cut the beef into large chunks and season with salt and pepper. Brown the meat well in oil in a large pot, working in batches if necessary. Remove the meat and sauté onion and garlic in the same pot until softened. Return the meat to the pot together with beef stock and bay leaves. Bring to a boil and let simmer for about 30 minutes. Remove stems and seeds from the dried chilies, toast them briefly in a dry pan, then soak them in warm water until soft. Blend the chilies together with tomatoes, spices, some onion, garlic and stock until smooth. Stir the sauce into the pot and continue simmering for 2.5 to 3 hours until the meat is tender enough to shred. Shred the beef into smaller pieces. Mix chopped onion and cilantro with lime juice and salt. Dip tortillas into the cooking broth and fry them in a pan. Add cheese and shredded meat, fold the tacos and fry until crispy and golden. Serve with cilantro, onion, lime wedges and broth for dipping.",
+    "shoppinglist": "Beef, dried chilies, onion, garlic, beef stock, bay leaves, tomatoes, vinegar, spices, tortillas, cheese, cilantro and lime",
+    "quote": "Tacos taste better when shared.",
+    "metadescription": "Recipe for birria tacos with tender slow-cooked beef and rich flavor.",
+    "image": "content/images/birriatacos.jpg"
+  },
+  {
+    "id": 2,
+    "heading": "Bread",
+    "description": "Rustic homemade bread with a crispy crust.",
+    "paragraph": "Combine flour, dry yeast, salt and oats or seeds in a large bowl. Mix honey with lukewarm water and combine with cold water before pouring it into the dry ingredients. Stir until a sticky dough forms and knead lightly. Cover the bowl and let the dough rise overnight. Transfer the dough onto a floured surface, fold it several times and shape it into a round loaf. Let it rise again for about 90 minutes on parchment paper. Preheat a cast iron pot with a lid in the oven. Carefully place the dough into the hot pot and bake with the lid on first, then remove the lid and continue baking until the bread is golden and crisp. Cool on a wire rack before slicing.",
+    "shoppinglist": "Flour, dry yeast, salt, oats or seeds, honey and water",
+    "quote": "Good bread makes any meal better.",
+    "metadescription": "Simple recipe for homemade crusty bread.",
+    "image": "content/images/Bread.jpg"
+  },
+  {
+    "id": 3,
+    "heading": "Chicken wings",
+    "description": "Spicy chicken wings with dip.",
+    "paragraph": "Mix flour, paprika, cayenne pepper, garlic powder, salt and pepper in a bowl. Melt butter in a saucepan and stir in hot sauce. Set aside. Make the dip by whisking blue cheese together with sour cream or cream and season to taste. Pat the chicken wings dry, coat them in the flour mixture and fry or bake them until crispy and cooked through. Toss the wings in the hot sauce mixture and serve immediately with celery sticks and blue cheese dip.",
+    "shoppinglist": "Chicken wings, flour, paprika, cayenne pepper, garlic powder, salt, pepper, butter, hot sauce, celery, blue cheese and sour cream",
+    "quote": "Sticky fingers, happy people.",
+    "metadescription": "Recipe for spicy chicken wings with blue cheese dip.",
+    "image": "content/images/chicken_wings.jpg"
+  },
+  {
+    "id": 4,
+    "heading": "Chili con carne",
+    "description": "Hearty chili with beef, beans and nachos.",
+    "paragraph": "Heat oil in a large pot and brown the ground beef together with chopped onion, garlic and chili. Add canned tomatoes and let simmer for a few minutes. Stir in beans, diced peppers, chili powder, cumin and salt. Continue cooking until the vegetables are tender but still slightly crisp. Adjust seasoning with more chili or salt if needed. Serve with sour cream, cheese, bread or nachos.",
+    "shoppinglist": "Ground beef, onion, garlic, chili, canned tomatoes, beans, bell peppers, chili powder, cumin and salt",
+    "quote": "A little heat never hurt anyone.",
+    "metadescription": "Quick and easy chili con carne recipe.",
+    "image": "content/images/chiliconcarne.jpg"
+  },
+  {
+    "id": 5,
+    "heading": "Churros with dulce de leche",
+    "description": "Crispy churros with cinnamon sugar and caramel sauce.",
+    "paragraph": "Melt butter in a saucepan and add water, sugar, vanilla and salt. Bring to a simmer, then stir in the flour until the dough comes together. Let it cool slightly before mixing in the eggs one at a time. Transfer the dough into a piping bag with a star tip. Heat oil in a pot and pipe strips of dough directly into the oil. Fry until golden and crispy, then drain on paper towels. For the dulce de leche sauce, heat sugar until melted and golden, then stir in sweetened condensed milk, butter and vanilla until smooth. Coat the churros in cinnamon sugar and serve with warm dulce de leche.",
+    "shoppinglist": "Butter, water, sugar, vanilla, salt, flour, eggs, oil, cinnamon and sweetened condensed milk",
+    "quote": "Dessert first is sometimes the right answer.",
+    "metadescription": "Recipe for crispy churros with dulce de leche.",
+    "image": "content/images/churros_duchedeleche.jpg"
+  },
+  {
+    "id": 6,
+    "heading": "Hamburger",
+    "description": "Classic burger with bacon, cheddar and red onion.",
+    "paragraph": "Start by making the onion marmalade. Cook sliced red onion slowly in oil until soft, then add vinegar and sugar and simmer until sticky and caramelized. Shape the ground beef gently into burger patties and season with salt and pepper. Grill or fry the burgers over high heat until nicely browned, then lower the heat and cook until done. Fry the bacon until crispy. Toast the burger buns lightly and prepare lettuce, tomato, cheddar cheese and dressing. Assemble the burgers with lettuce, burger patty, cheddar, bacon, onion marmalade and your favorite sauce.",
+    "shoppinglist": "Burger buns, ground beef, cheddar cheese, bacon, lettuce, tomato, red onion, vinegar, sugar, salt, pepper and dressing",
+    "quote": "A burger is always a good idea.",
+    "metadescription": "Homemade burger with bacon, cheddar cheese and red onion.",
+    "image": "content/images/hamburger.jpg"
+  },
+  {
+    "id": 7,
+    "heading": "Homemade pasta",
+    "description": "Fresh pasta made completely from scratch.",
+    "paragraph": "Place the flour on a work surface and create a well in the center. Add eggs, egg yolks and salt to the middle and slowly mix everything together with a fork. Knead the dough for several minutes until smooth and elastic. Wrap the dough in plastic wrap and let it rest for about 30 minutes. Divide the dough into smaller pieces and roll them through a pasta machine, gradually making the sheets thinner. Shape the pasta into tagliatelle, spaghetti or lasagna sheets. Cook the fresh pasta in salted boiling water for a few minutes until tender.",
+    "shoppinglist": "Flour, eggs, egg yolks and salt",
+    "quote": "Fresh pasta is worth the effort.",
+    "metadescription": "Recipe for homemade fresh pasta.",
+    "image": "content/images/homemade_pasta.jpg"
+  },
+  {
+    "id": 8,
+    "heading": "Lasagna",
+    "description": "Layered lasagna with meat sauce, béchamel and melted cheese.",
+    "paragraph": "Start by making the meat sauce. Sauté onion, garlic, carrots and celery in olive oil until soft. Add ground beef and cook until browned. Stir in tomato paste, canned tomatoes and seasonings, then simmer until rich and flavorful. Make the béchamel sauce by melting butter in a saucepan, whisking in flour and gradually adding milk until smooth. Season with salt, pepper and nutmeg. Layer meat sauce, pasta sheets and béchamel sauce in an oven dish. Repeat the layers and finish with béchamel and grated cheese on top. Bake until golden and bubbling. Let the lasagna rest for several minutes before serving.",
+    "shoppinglist": "Ground beef, onion, garlic, carrots, celery, canned tomatoes, tomato paste, lasagna sheets, butter, flour, milk, cheese, salt, pepper and nutmeg",
+    "quote": "Comfort food in layers.",
+    "metadescription": "Homemade lasagna with meat sauce and creamy béchamel.",
+    "image": "content/images/lasagna.jpg"
+  },
+  {
+    "id": 9,
+    "heading": "Nut roast",
+    "description": "Savory nut roast wrapped in crispy pastry.",
+    "paragraph": "Cook quinoa or lentils according to package instructions and let cool slightly. Fry mushrooms, onion and garlic in a pan until the moisture has evaporated and the flavors are concentrated. Mix the vegetables together with chopped nuts, cooked quinoa or lentils, herbs and dried cranberries. Adjust the texture with breadcrumbs or oats if needed. Place puff pastry on baking paper and spread the filling in the center. Fold the pastry around the filling and seal the edges. Brush with egg and bake until golden brown and crispy. Let the roast rest slightly before slicing and serving.",
+    "shoppinglist": "Quinoa or lentils, mushrooms, onion, garlic, mixed nuts, herbs, cranberries, puff pastry, breadcrumbs and egg",
+    "quote": "Vegetarian food can still be a feast.",
+    "metadescription": "Recipe for a rich and flavorful nut roast.",
+    "image": "content/images/nottestek.jpg"
+  },
+  {
+    "id": 10,
+    "heading": "Pizza",
+    "description": "Crispy pizza with tomato sauce, vegetables and oregano.",
+    "paragraph": "Prepare the pizza dough and let it rise until light and airy. Make a tomato sauce by simmering canned tomatoes with garlic, olive oil, oregano, salt and pepper. Slice vegetables such as onions, mushrooms and peppers, then sauté them briefly in a pan. Stretch the dough into thin pizza bases and spread over the tomato sauce. Top with vegetables, olives and cheese if desired. Bake the pizza at high heat until the crust is crispy and golden. Finish with fresh oregano, olive oil or chili flakes before serving.",
+    "shoppinglist": "Pizza dough, canned tomatoes, garlic, olive oil, oregano, onions, mushrooms, peppers, olives and cheese",
+    "quote": "Pizza is never a bad plan.",
+    "metadescription": "Homemade pizza with vegetables, olives and oregano.",
+    "image": "content/images/pizza.jpg"
+  },
+  {
+    "id": 11,
+    "heading": "Red wine gravy",
+    "description": "Rich red wine sauce perfect for meat dishes.",
+    "paragraph": "Finely chop shallots and garlic. Add them to a saucepan together with balsamic vinegar, beef stock and red wine. Simmer gently until the liquid has reduced by about half and the flavors are concentrated. Strain the sauce if desired and return it to the pan. Whisk in cold butter a little at a time until the sauce becomes glossy and smooth. Season with salt and pepper before serving.",
+    "shoppinglist": "Shallots, garlic, balsamic vinegar, beef stock, red wine, butter, salt and pepper",
+    "quote": "A good sauce saves the day.",
+    "metadescription": "Simple and flavorful red wine gravy recipe.",
+    "image": "content/images/red_wine_gravy.jpg"
+  },
+  {
+    "id": 12,
+    "heading": "Soup dumplings",
+    "description": "Delicate dumplings filled with hot soup and meat.",
+    "paragraph": "Prepare a rich broth and chill it until it turns into jelly. Dice the jelly into small cubes. Mix ground meat with ginger, garlic, spring onion, soy sauce and sesame oil. Fold the broth jelly into the filling carefully. Place a spoonful of filling into each dumpling wrapper and seal tightly. Steam the dumplings in a bamboo steamer until the dough is soft and translucent and the filling is cooked through. Serve immediately with soy sauce, vinegar and chili oil.",
+    "shoppinglist": "Dumpling wrappers, ground meat, broth jelly, ginger, garlic, spring onion, soy sauce, sesame oil, vinegar and chili oil",
+    "quote": "Small parcels, big flavour.",
+    "metadescription": "Recipe for soup dumplings with rich broth filling.",
+    "image": "content/images/soup_dumplings.jpg"
+  }
+]
